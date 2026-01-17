@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8" />
+    <title>Kutubxona — MENTARO</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./images/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./images/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./images/site.webmanifest" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MENTARO</a>
+        </div>
+
+        <!-- NAVIGATION LINKS -->
+        <nav class="main-nav" id="navMain">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn">Videolar</a>
+          <a href="news.html" class="btn">Yangiliklar</a>
+          <a href="library.html" class="btn active">Kutubxona</a>
+          <a href="yutuqlar.html" class="btn">Yutuqlar</a>
+          <a href="talents.html" class="btn">Top o‘quvchilar</a>
+          <a href="contact.html" class="btn">Aloqa</a>
+          <a href="profile.html" class="profile-icon" title="Profil">
+            <i class="fas fa-user-circle"></i>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container fade-in" style="padding: 36px 0">
+      <h1>📚 Kutubxona</h1>
+      <p class="muted">
+        BU YERDA SIZ UCHUN KERAKLI BO'LGAN KITOBLARNI BARCHASINI TOPISHINGIZ
+        MUMKIN!
+      </p>
+
+      <div class="card" style="margin-top: 12px">
+        <input id="bookSearch" placeholder="Qidirish (nom yoki havola)" />
+      </div>
+
+      <div id="bookFormBox" class="card hidden">
+        <h3>Kitob qo‘shish</h3>
+        <form id="bookForm">
+          <input id="bookTitle" placeholder="Kitob nomi" required />
+          <input
+            id="bookLink"
+            placeholder="Havola yoki PDF linki (ixtiyoriy)"
+          />
+          <button class="btn primary" type="submit">Qo‘shish</button>
+        </form>
+      </div>
+
+      <h2>MENTARO Kutubxonasi</h2>
+
+      <p>
+        Mentaro kutubxonasi – bilim maskani. Unda o‘quvchilar va
+        o‘qituvchilar uchun zarur bo‘lgan badiiy, ilmiy-ommabop va darslik
+        kitoblari mavjud. Platforma doirasida turli yosh va yo‘nalishdagi
+        foydalanuvchilar uchun keng qamrovli resurslar taqdim etiladi.
+      </p>
+
+      <h3>Asosiy imkoniyatlar:</h3>
+      <ul>
+        <li>Badiiy adabiyotlar – o‘zbek va jahon adabiyoti durdonalari</li>
+        <li>
+          Ilmiy va ma’rifiy kitoblar – ensiklopediyalar, lug‘atlar, qo‘llanmalar
+        </li>
+        <li>Elektron kutubxona – zamonaviy o‘quv resurslari</li>
+        <li>
+          Kitobxonlik tadbirlari – muntazam ravishda kitobxonlik haftaliklari
+          tashkil etiladi
+        </li>
+      </ul>
+
+      <div id="bookList" class="media-grid" style="margin-top: 18px"></div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — MENTARO</p>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+    <script src="menu.js"></script>
+  </body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Videolar — MENTARO</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./images/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./images/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./images/site.webmanifest" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MENTARO</a>
+        </div>
+
+        <!-- NAVIGATION LINKS -->
+        <nav class="main-nav" id="navMain">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn active">Videolar</a>
+          <a href="news.html" class="btn">Yangiliklar</a>
+          <a href="library.html" class="btn">Kutubxona</a>
+          <a href="yutuqlar.html" class="btn">Yutuqlar</a>
+          <a href="talents.html" class="btn">Top o‘quvchilar</a>
+          <a href="contact.html" class="btn">Aloqa</a>
+          <a href="profile.html" class="profile-icon" title="Profil">
+            <i class="fas fa-user-circle"></i>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container fade-in" style="padding: 36px 0">
+      <h1>📺 Videolar</h1>
+      <p class="muted">
+        BU YERDA SIZ UCHUN MENTARO HAYOTI VA O'QUVCHILAR BILAN INTERVYULAR
+      </p>
+
+      <div id="videoFormBox" class="card hidden">
+        <h3>Video qo‘shish</h3>
+        <form id="videoForm">
+          <input id="videoTitle" placeholder="Sarlavha" required />
+          <textarea id="videoDesc" placeholder="Izoh" rows="3"></textarea>
+          <input
+            id="videoLink"
+            placeholder="YouTube havola (https://...)"
+            required
+          />
+          <button class="btn primary" type="submit">Qo‘shish</button>
+        </form>
+      </div>
+
+      <h2>MENTARO hayotidan videolar</h2>
+
+      <div class="video-container">
+        <div class="video-card">
+          <iframe
+            src="https://www.youtube.com/embed/lU_8CMrzB7s?si=BgRFIzRI7I3G6g1m"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+          <div class="video-info">
+            <h3>Bilimlar kuni – 2025</h3>
+            <p>
+              MENTAROda yangi o‘quv yilining ochilish tantanasi. O‘quvchilar
+              va o‘qituvchilar tomonidan tayyorlangan sahna ko‘rinishlari va
+              konsert dasturi.
+            </p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <iframe
+            src="https://www.youtube.com/embed/lU_8CMrzB7s?si=BgRFIzRI7I3G6g1m"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+          <div class="video-info">
+            <h3>Sport musobaqalari</h3>
+            <p>
+              Shahar miqyosida tashkil etilgan futbol musobaqasida MENTARO
+              jamoasi g‘oliblikni qo‘lga kiritdi.
+            </p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <iframe
+            src="https://www.youtube.com/embed/lU_8CMrzB7s?si=BgRFIzRI7I3G6g1m"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+          <div class="video-info">
+            <h3>Iqtidorli o‘quvchilar chiqishlari</h3>
+            <p>
+              Qo‘shiqlar, raqslar va sahna ko‘rinishlari orqali o‘quvchilarimiz
+              o‘z iqtidorlarini namoyish qilishdi.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div id="videoList" class="media-grid" style="margin-top: 18px"></div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — MENTARO</p>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+    <script src="menu.js"></script>
+  </body>
+</html>

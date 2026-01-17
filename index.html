@@ -1,0 +1,165 @@
+ <!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8" />
+    <title>MENTARO</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link 
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./images/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />      
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./images/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./images/site.webmanifest" />
+  </head>
+  <body>
+    <!-- LOADER -->
+    <div id="loader">
+      <h1 class="loader-title">
+        <span>M</span><span>E</span><span>N</span><span>T</span><span>A</span
+        ><span>R</span><span>O</span>
+      </h1>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MENTARO</a>
+        </div>
+
+        <nav class="main-nav" id="navMain">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn">Videolar</a>
+          <a href="news.html" class="btn">Yangiliklar</a>
+          <a href="library.html" class="btn">Kutubxona</a>
+          <a href="yutuqlar.html" class="btn">Yutuqlar</a>
+          <a href="talents.html" class="btn">Top o'quvchilar</a>
+          <a href="contact.html" class="btn">Aloqa</a>
+          <a
+            href="profile.html"
+            id="navProfile"
+            class="profile-icon"
+            title="Profil"
+          >
+            <i class="fas fa-user-circle"></i>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main class="fade-in">
+      <section class="hero-parallax" id="hero">
+        <div class="hero-overlay">
+          <div class="container hero-content">
+            <div class="hero-left">
+              <h1 class="hero-title">MENTARO</h1>
+              <div class="typing-wrap">
+                <span id="typing" class="typing"></span>
+              </div>
+              <p class="hero-desc">MENTARO — IMKONYATLAR MAKONI!</p>
+              <div class="hero-btns">
+                <a href="yutuqlar.html" class="btn outline">Yutuqlar</a>
+                <a href="videos.html" class="btn outline">Videolar</a>
+                <a href="news.html" class="btn outline">Yangiliklar</a>
+              </div>
+            </div>
+
+            <div class="hero-right">
+              <div class="card preview-card">
+                <h4>Tezkor e'lon</h4>
+                <div id="ticker" class="ticker">
+                  Demo e'lon: MENTARO ishga tushdi!
+                </div>
+              </div>
+              <div class="card preview-card">
+                <h4>So'nggi videolar</h4>
+                <div id="homeVideos" class="media-grid"></div>
+              </div>
+              <div class="card preview-card">
+                <h4>So'nggi yangiliklar</h4>
+                <div id="homeNews" class="media-grid"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container features">
+        <div class="grid-3">
+          <div class="card feature">
+            <i class="fas fa-bullhorn fa-2x"></i>
+            <h3>Yangiliklar</h3>
+            <p class="muted">MENTARO yangiliklari, e'lonlar.</p>
+          </div>
+          <div class="card feature">
+            <i class="fas fa-video fa-2x"></i>
+            <h3>Videolar</h3>
+            <p class="muted">Reportajlar, darsliklar va tadbirlar.</p>
+          </div>
+          <div class="card feature">
+            <i class="fas fa-book fa-2x"></i>
+            <h3>Kutubxona</h3>
+            <p class="muted">Elektron kitoblar va qo'llanmalar.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — MENTARO</p>
+      </div>
+    </footer>
+
+    <!-- === CHATBOT START === -->
+    <div id="chatbot-toggle" class="chatbot-toggle">💬</div>
+
+    <div id="chatbot" class="chatbot-container">
+      <div class="chatbot-header">
+        <span>Qo‘llab-quvvatlash markazi</span>
+        <button id="chatbot-close" class="chatbot-close">✕</button>
+      </div>
+
+      <div id="chatbot-messages" class="chatbot-messages">
+        <div class="chat-message bot">
+          Salom! Sizga qanday yordam bera olaman?
+        </div>
+      </div>
+
+      <div id="chatbot-quick-replies">
+        <button class="quick-btn">Parolni unutdim</button>
+        <button class="quick-btn">Sayt ishlamayapti</button>
+        <button class="quick-btn">Admin bilan bog‘lanish</button>
+      </div>
+
+      <div class="chatbot-input-box">
+        <input type="text" id="chatbot-input" placeholder="Xabar yozing..." />
+        <button id="chatbot-send" class="chatbot-send">📨</button>
+      </div>
+    </div>
+    <!-- === CHATBOT END === -->
+
+    <script src="app.js"></script>
+    <script src="menu.js"></script>
+    <script src="chatbot.js"></script>
+  </body>
+</html>
+

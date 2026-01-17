@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8" />
+    <title>Yangiliklar — MENTARO</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./images/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./images/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./images/site.webmanifest" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MENTARO</a>
+        </div>
+
+        <!-- NAVIGATION LINKS -->
+        <nav class="main-nav" id="navMain">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn">Videolar</a>
+          <a href="news.html" class="btn active">Yangiliklar</a>
+          <a href="library.html" class="btn">Kutubxona</a>
+          <a href="yutuqlar.html" class="btn">Yutuqlar</a>
+          <a href="talents.html" class="btn">Top o‘quvchilar</a>
+          <a href="contact.html" class="btn">Aloqa</a>
+          <a href="profile.html" class="profile-icon" title="Profil">
+            <i class="fas fa-user-circle"></i>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container fade-in" style="padding: 36px 0">
+      <h1>📰 Yangiliklar</h1>
+      <p class="muted">
+        Mentaro platformasiga oid barcha yangiliklarni shu yerdan topishingiz mumkin!
+      </p>
+
+      <div class="news-form">
+        <h2>📝 Yangilik qo‘shish</h2>
+        <form>
+          <input type="text" placeholder="Sarlavha" required />
+          <textarea rows="4" placeholder="Matn" required></textarea>
+          <input type="url" placeholder="Rasm URL (ixtiyoriy)" />
+          <button type="submit" class="btn primary">Qo‘shish</button>
+        </form>
+      </div>
+
+      <h1>📰 So‘nggi yangiliklar</h1>
+
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="images/bilimlar-kuni.jpg" alt="Bilimlar kuni" />
+          <div class="news-content">
+            <h3>🎉 Bilimlar kuni tadbiri</h3>
+            <p>
+              1-sentabr kuni Mentaro foydalanuvchilari uchun yangi o‘quv yili
+              boshiga bag‘ishlangan maxsus dastur taqdim etildi.
+            </p>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="images/sport.jpg" alt="Sport musobaqalari" />
+          <div class="news-content">
+            <h3>⚽ Yoshlar o‘rtasida sport muvaffaqiyatlari</h3>
+            <p>
+              Mentaro hamkor maktablarining sport jamoalari o‘quvchilar orasida
+              sog‘lom turmush tarzini targ‘ib etishda davom etmoqda.
+            </p>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="images/fan-olimpiada.jpg" alt="Fan olimpiadasi" />
+          <div class="news-content">
+            <h3>📚 Fan olimpiadasidagi yutuqlar</h3>
+            <p>
+              Mentaro jamoasi tomonidan qo‘llab-quvvatlangan bir nechta
+              o‘quvchilar respublika fan olimpiadasida yuqori natijalar ko‘rsatdi.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div id="newsList" class="media-grid" style="margin-top: 18px"></div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — MENTARO</p>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+    <script src="menu.js"></script>
+  </body>
+</html>

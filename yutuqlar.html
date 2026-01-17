@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Yutuqlar — MENTARO</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./images/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./images/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./images/site.webmanifest" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MENTARO</a>
+        </div>
+
+        <!-- NAVIGATION LINKS -->
+        <nav class="main-nav" id="navMain">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn">Videolar</a>
+          <a href="news.html" class="btn">Yangiliklar</a>
+          <a href="library.html" class="btn">Kutubxona</a>
+          <a href="yutuqlar.html" class="btn active">Yutuqlar</a>
+          <a href="talents.html" class="btn">Top o‘quvchilar</a>
+          <a href="contact.html" class="btn">Aloqa</a>
+          <a href="profile.html" class="profile-icon" title="Profil">
+            <i class="fas fa-user-circle"></i>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container fade-in" style="padding: 36px 0">
+      <h1>🏆 O‘quvchi yutuqlari</h1>
+      <p class="muted">
+        Bu yerda barcha MENTARO o'quvchilarning yutuqlari bilan tanishib chiqishingiz mumkin
+      </p>
+
+      <div id="achFormBox" class="card hidden">
+        <h3>Yangi yutuq qo‘shish</h3>
+        <form id="achForm">
+          <input id="achName" placeholder="O‘quvchi ismi" required />
+          <textarea
+            id="achDesc"
+            placeholder="Yutuq tavsifi"
+            rows="3"
+            required
+          ></textarea>
+          <button class="btn primary" type="submit">Qo‘shish</button>
+        </form>
+      </div>
+
+      <h2>MENTARO faxrli o‘quvchilari</h2>
+      <p class="muted">Ularning erishgan yutuqlari bilan tanishing:</p>
+
+      <div class="achievements">
+        <!-- O‘quvchi 1 -->
+        <div class="achievement-card">
+          <img src="images/student1.jpg" alt="O‘quvchi rasmi" />
+          <div class="achievement-info">
+            <h3>Ali Karimov</h3>
+            <p>🏅 Matematika fan olimpiadasida Respublika 1-o‘rni</p>
+            <p>📚 Fizika fanidan xalqaro tanlovda faxriy yorliq</p>
+          </div>
+        </div>
+
+        <!-- O‘quvchi 2 -->
+        <div class="achievement-card">
+          <img src="images/student2.jpg" alt="O‘quvchi rasmi" />
+          <div class="achievement-info">
+            <h3>Dilnoza Ahmedova</h3>
+            <p>🥇 Ingliz tili olimpiadasida Toshkent viloyati 1-o‘rni</p>
+            <p>🌍 IELTS 7.5 sertifikat egasi</p>
+          </div>
+        </div>
+
+        <!-- O‘quvchi 3 -->
+        <div class="achievement-card">
+          <img src="images/student3.jpg" alt="O‘quvchi rasmi" />
+          <div class="achievement-info">
+            <h3>Bekzod Mirzayev</h3>
+            <p>⚽ Sport musobaqalarida 3 karra chempion</p>
+            <p>🏆 Yosh futbolchilar ligasida eng yaxshi hujumchi</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="achList" class="media-grid" style="margin-top: 18px"></div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — MENTARO</p>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+    <script src="menu.js"></script>
+  </body>
+</html>

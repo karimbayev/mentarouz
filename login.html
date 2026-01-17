@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <title>Kirish — MENTARO</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MENTARO</a>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="login.html" class="btn active">Kirish</a>
+          <a href="register.html" class="btn">Ro‘yxatdan o‘tish</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="auth-page">
+      <div class="card auth-card">
+        <h2>Kirish</h2>
+        <form id="loginFormPage">
+          <div class="input-group">
+            <i class="fas fa-user"></i>
+            <input
+              type="text"
+              id="loginUser"
+              placeholder="Email yoki foydalanuvchi nomi"
+              required
+            />
+          </div>
+          <div class="input-group">
+            <i class="fas fa-lock"></i>
+            <input
+              type="password"
+              id="loginPass"
+              placeholder="Parol"
+              required
+            />
+          </div>
+          <button type="submit" class="btn primary">Kirish</button>
+        </form>
+        <p class="muted" style="margin-top: 12px">
+          Hisobingiz yo‘qmi? <a href="register.html">Ro‘yxatdan o‘ting</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — MENTARO</p>
+      </div>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

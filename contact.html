@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Aloqa — MENTARO</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./images/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./images/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./images/site.webmanifest" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MENTARO</a>
+        </div>
+
+        <nav class="main-nav" id="navMain">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn">Videolar</a>
+          <a href="news.html" class="btn">Yangiliklar</a>
+          <a href="library.html" class="btn">Kutubxona</a>
+          <a href="yutuqlar.html" class="btn">Yutuqlar</a>
+          <a href="talents.html" class="btn">Top o‘quvchilar</a>
+          <a href="contact.html" class="btn active">Aloqa</a>
+          <a href="profile.html" class="profile-icon" title="Profil">
+            <i class="fas fa-user-circle"></i>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="contact-section container fade-in">
+      <h2>Aloqa</h2>
+      <p class="intro">
+        Biz bilan bog‘lanishingiz uchun qulay aloqa kanallarini taqdim etamiz.
+        Taklif va fikrlaringizni mamnuniyat bilan kutib qolamiz ✨
+      </p>
+
+      <div class="contact-grid">
+        <!-- Forma -->
+        <div class="card form-card">
+          <h3>✍️ Taklif va fikrlar</h3>
+          <form>
+            <input type="text" placeholder="Ismingiz" required />
+            <input type="email" placeholder="Email (ixtiyoriy)" />
+            <textarea placeholder="Xabar..." required></textarea>
+            <button type="submit">
+              <i class="fas fa-paper-plane"></i> Yuborish
+            </button>
+          </form>
+        </div>
+
+        <!-- Biz haqimizda -->
+        <div class="card about-card">
+          <h3>Biz haqimizda</h3>
+          <p>
+            <b>MENTARO</b> — ta’lim, iqtidor va kreativlik uchun mo‘ljallangan
+            onlayn platforma bo‘lib, o‘quvchilar va o‘qituvchilar uchun keng
+            imkoniyatlar yaratadi.
+          </p>
+          <p>
+            Bizning maqsadimiz — yoshlarning yutuqlari, qiziqishlari va
+            iqtidorlarini keng ommaga namoyish etish hamda zamonaviy ta’lim
+            kontentlarini yetkazib berishdir.
+          </p>
+          <ul>
+            <li>📺 Videolar va ko‘rsatuvlar</li>
+            <li>📰 Yangiliklar</li>
+            <li>📚 Kitoblar va ta’lim materiallari</li>
+            <li>🏆 Yutuqlar va iqtidorli o‘quvchilar</li>
+          </ul>
+          <p>
+            <b>Email:</b> <a href="mailto:info@mentaro.uz">info@mentaro.uz</a
+            ><br />
+            <b>Telefon:</b> +998 (70) 047-00-27<br />
+            <b>Manzil:</b> Xorazm viloyati, Yangibozor tumani<br />
+            <b>Asoschi:</b> Karimboyev Nurmuhammad
+          </p>
+        </div>
+
+        <!-- Ijtimoiy tarmoqlar -->
+        <div class="card social-card">
+          <h3>🌐 Ijtimoiy tarmoqlar</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="card faq-card">
+          <h3>❓ Ko‘p beriladigan savollar</h3>
+          <details>
+            <summary>📌 Videoni qanday yuborish mumkin?</summary>
+            <p>Siz videoni <b>“Yuklash”</b> bo‘limidan yuborishingiz mumkin.</p>
+          </details>
+          <details>
+            <summary>📌 Kutubxonadan qanday foydalaniladi?</summary>
+            <p>
+              Kutubxona sahifasiga kirib, kerakli materiallarni onlayn
+              o‘qishingiz mumkin.
+            </p>
+          </details>
+          <details>
+            <summary>📌 Aloqa uchun yana qanday yo‘llar mavjud?</summary>
+            <p>Email va telefon orqali bog‘lanishingiz mumkin.</p>
+          </details>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — MENTARO</p>
+      </div>
+    </footer>
+
+    <!-- === CHATBOT START === -->
+    <div id="chatbot-toggle" class="chatbot-toggle">💬</div>
+
+    <div id="chatbot" class="chatbot-container">
+      <div class="chatbot-header">
+        <span>Qo‘llab-quvvatlash markazi</span>
+        <button id="chatbot-close" class="chatbot-close">✕</button>
+      </div>
+
+      <div id="chatbot-messages" class="chatbot-messages">
+        <div class="chat-message bot">
+          Salom! Sizga qanday yordam bera olaman?
+        </div>
+      </div>
+
+      <div id="chatbot-quick-replies">
+        <button class="quick-btn">Parolni unutdim</button>
+        <button class="quick-btn">Sayt ishlamayapti</button>
+        <button class="quick-btn">Admin bilan bog‘lanish</button>
+      </div>
+
+      <div class="chatbot-input-box">
+        <input type="text" id="chatbot-input" placeholder="Xabar yozing..." />
+        <button id="chatbot-send" class="chatbot-send">📨</button>
+      </div>
+    </div>
+    <!-- === CHATBOT END === -->
+
+    <!-- JS -->
+    <script src="chatbot.js"></script>
+    <script src="app.js"></script>
+    <script src="menu.js"></script>
+  </body>
+</html>

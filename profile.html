@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Profil — MENTARO</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./images/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./images/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./images/site.webmanifest" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MENTARO</a>
+        </div>
+
+        <!-- NAVIGATION LINKS -->
+        <nav class="main-nav" id="navMain">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn">Videolar</a>
+          <a href="news.html" class="btn">Yangiliklar</a>
+          <a href="library.html" class="btn">Kutubxona</a>
+          <a href="yutuqlar.html" class="btn">Yutuqlar</a>
+          <a href="talents.html" class="btn">Top o'quvchilar</a>
+          <a href="contact.html" class="btn">Aloqa</a>
+          <a
+            href="profile.html"
+            id="navProfile"
+            class="profile-icon"
+            title="Profil"
+          >
+            <i class="fas fa-user-circle"></i>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container fade-in" style="padding: 36px 0">
+      <h1>👤 Profil</h1>
+
+      <div id="loginBox" class="card">
+        <p>
+          Profilni ko'rish uchun <a href="login.html">kiring</a> yoki
+          <a href="register.html">ro'yxatdan o'ting</a>.
+        </p>
+      </div>
+
+      <div id="profileBox" class="card hidden">
+        <h2>Profil ma'lumotlari</h2>
+        <p><b>Ism:</b> Nurmuhammad Karimboyev</p>
+        <p><b>Rol:</b> Admin / O'quvchi / Sardor (tanlash mumkin)</p>
+        <p><b>Email:</b> info@mentaro.uz</p>
+        <p>
+          <b>Qo'shimcha ma'lumot:</b> Bu yerda foydalanuvchi profil tafsilotlari
+          ko'rsatiladi.
+        </p>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — MENTARO</p>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="menu.js"></script>
+    <script src="app.js"></script>
+    <script>
+      // Profilni ko'rsatish
+      const loginBox = document.getElementById("loginBox");
+      const profileBox = document.getElementById("profileBox");
+
+      // Masalan, foydalanuvchi tizimga kirgan bo'lsa:
+      const isLoggedIn = false;
+
+      if (isLoggedIn) {
+        loginBox.classList.add("hidden");
+        profileBox.classList.remove("hidden");
+      } else {
+        loginBox.classList.remove("hidden");
+        profileBox.classList.add("hidden");
+      }
+    </script>
+  </body>
+</html>
